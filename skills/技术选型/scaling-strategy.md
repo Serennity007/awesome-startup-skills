@@ -46,7 +46,7 @@ STAGE 4: SCALE (100K-1M+ users)
 ├── Database sharding (if needed)
 ├── Global CDN and edge computing
 ├── Auto-scaling infrastructure
-├── Comprehensive observability
+├── Complete observability
 └── Focus: Cost optimization and resilience
 ```
 
@@ -273,7 +273,7 @@ app.post('/api/signup', async (req, res) => {
 });
 ```
 
-4. **Comprehensive observability**
+4. **Complete observability**
 ```
 THREE PILLARS OF OBSERVABILITY:
 

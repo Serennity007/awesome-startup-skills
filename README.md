@@ -18,7 +18,7 @@
 
 ## English
 
-A curated collection of AI-powered skills for founders, indie hackers, and side-project builders. Each skill is a comprehensive, actionable playbook — with frameworks, templates, case studies, and pitfalls to avoid.
+A curated collection of AI-powered skills for founders, indie hackers, and side-project builders. Each skill is a complete, actionable playbook — with frameworks, templates, case studies, and pitfalls to avoid.
 
 **Who is this for?**
 

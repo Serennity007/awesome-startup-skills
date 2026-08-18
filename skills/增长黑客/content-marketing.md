@@ -22,7 +22,7 @@ Use this skill when you:
 ```
                   ┌──────────────┐
                   │  PILLAR      │  1-3 hero pieces per quarter
-                  │  CONTENT     │  (Comprehensive guides, reports)
+                  │  CONTENT     │  (Complete guides, reports)
                  ┌┴──────────────┴┐
                  │  CLUSTER        │  8-12 supporting pieces per pillar
                  │  CONTENT        │  (Blog posts, tutorials, analysis)
@@ -90,7 +90,7 @@ What content do they share?
 
 **Pillar content characteristics:**
 - 3,000-10,000+ words
-- Comprehensive and definitive
+- Complete and definitive
 - Ranks for a broad keyword
 - Links to cluster content
 - Updated quarterly
@@ -112,7 +112,7 @@ What content do they share?
 ## How [Topic] Works: A Step-by-Step Guide / [主题]如何运作
 [1000-2000 words. The core educational content.]
 
-## [Topic] Best Practices / [主题]最佳实践
+## [Topic] Proven Patterns / [主题]最佳实践
 [800-1200 words. Actionable tips with examples.]
 
 ## Common [Topic] Mistakes to Avoid / [主题]常见错误
@@ -192,7 +192,7 @@ PAID AMPLIFICATION (Optional):
 
 **Community-specific sharing strategies:**
 
-| Platform | Best Practices | Timing |
+| Platform | Proven Patterns | Timing |
 |----------|---------------|--------|
 | Reddit | Provide value first, don't self-promote | Weekday mornings |
 | Hacker News | Technical, data-driven, no marketing speak | Tue-Thu, 9-11am ET |

@@ -24,7 +24,7 @@ Since this repository contains only Markdown documentation files and GitHub work
 - No secrets or credentials should ever be stored in this repository
 - External links are periodically reviewed for safety
 
-## Best Practices / 最佳实践
+## Proven Patterns / 最佳实践
 
 - Never include API keys, tokens, or credentials in any file
 - Verify external links before adding them to skill files

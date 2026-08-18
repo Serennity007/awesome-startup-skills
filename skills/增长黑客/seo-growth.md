@@ -388,7 +388,7 @@ Headers:
 Content:
 [ ] Primary keyword in first 100 words
 [ ] Keyword density natural (not stuffed)
-[ ] Content is comprehensive (covers the topic fully)
+[ ] Content is complete (covers the topic fully)
 [ ] Internal links to 3-5 related pages
 [ ] External links to 2-3 authoritative sources
 [ ] Images have descriptive alt text

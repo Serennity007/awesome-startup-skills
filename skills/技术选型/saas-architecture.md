@@ -293,7 +293,7 @@ ENTERPRISE (Premium):
 [ ] Dedicated support
 ```
 
-### Step 5: API Design Best Practices / API设计最佳实践
+### Step 5: API Design Proven Patterns / API设计最佳实践
 
 **REST API conventions:**
 

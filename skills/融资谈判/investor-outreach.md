@@ -82,7 +82,7 @@ Recent Activity:
 
 | Source | Best For | Cost |
 |--------|----------|------|
-| Crunchbase | Comprehensive investor database | Freemium |
+| Crunchbase | Complete investor database | Freemium |
 | PitchBook | Detailed fund and portfolio data | Paid |
 | AngelList | Angel investors and syndicates | Free |
 | Signal (NFX) | Investor-founder matching | Free |
