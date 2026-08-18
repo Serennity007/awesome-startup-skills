@@ -1,6 +1,6 @@
 # Content Marketing for Startups / 创业公司内容营销
 
-> A battle-tested content strategy framework to attract, engage, and convert your ideal customers — without a big budget.
+> A tried-and-true content strategy framework to attract, engage, and convert your ideal customers — without a big budget.
 
 ## When to Use / 使用场景
 
@@ -290,7 +290,7 @@ This week I [personal anecdote related to topic].
 
 ### Case Study 1: HubSpot — The Content Empire
 
-**Strategy:** Created the definitive inbound marketing content library.
+**Strategy:** Created the go-to inbound marketing content library.
 
 **Key moves:**
 - Published 1,000+ blog posts in the first 2 years

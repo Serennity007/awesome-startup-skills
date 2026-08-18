@@ -1,6 +1,6 @@
 # SaaS Architecture Patterns / SaaS 架构模式
 
-> Battle-tested architecture patterns for building multi-tenant SaaS applications that scale from day one.
+> Tried-and-true architecture patterns for building multi-tenant SaaS applications that scale from day one.
 
 ## When to Use / 使用场景
 

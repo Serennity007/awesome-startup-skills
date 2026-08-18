@@ -361,7 +361,7 @@ ESTIMATED MONTHLY COST: $___
 - Redis for caching and queues
 - Deployed on Heroku initially, then Kubernetes
 
-**Result:** Built a production-ready product in 3 months. Now serves 5,000+ companies.
+**Result:** Built a production product in 3 months. Now serves 5,000+ companies.
 
 **Lesson:** Boring, well-established technologies let you focus on the product, not fighting the stack.
 
@@ -394,7 +394,7 @@ ESTIMATED MONTHLY COST: $___
 
 **Result:** Built and launched in weeks. 100K+ users. The open-source nature drove adoption.
 
-**Lesson:** A modern, opinionated stack with excellent developer experience can be both fast to build AND production-ready.
+**Lesson:** A modern, opinionated stack with excellent developer experience can be both fast to build AND production.
 
 ## Pitfalls / 常见陷阱
 
@@ -443,7 +443,7 @@ ESTIMATED MONTHLY COST: $___
 - [T3 Stack](https://create.t3.gg/) — Full-stack TypeScript starter
 - [Supabase](https://supabase.com/) — Open-source Firebase alternative
 - [shadcn/ui](https://ui.shadcn.com/) — Beautifully designed components
-- [Vercel Templates](https://vercel.com/templates) — Production-ready starters
+- [Vercel Templates](https://vercel.com/templates) — Production starters
 - [Railway](https://railway.app/) — Infrastructure made simple
 - [Neon](https://neon.tech/) — Serverless PostgreSQL
 - [Thoughtworks Technology Radar](https://www.thoughtworks.com/radar) — Technology trends
