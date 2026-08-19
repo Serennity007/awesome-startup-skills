@@ -90,7 +90,7 @@ What content do they share?
 
 **Pillar content characteristics:**
 - 3,000-10,000+ words
-- Complete and definitive
+- Complete and authoritative
 - Ranks for a broad keyword
 - Links to cluster content
 - Updated quarterly
