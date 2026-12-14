@@ -8,7 +8,7 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![CI](https://github.com/liangzhengtao/awesome-startup-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/liangzhengtao/awesome-startup-skills/actions/workflows/ci.yml)
 
-> **从想法到上市。每位创业者必备的 12 项 AI 技能。**
+> **从想法到上市。每位创业者必备的 13 项 AI 技能。**
 
 ---
 
@@ -45,6 +45,7 @@
 |------|------|------|
 | 融资 PPT | 12 页投资人故事框架、模板和案例研究 | [`skills/融资谈判/pitch-deck.md`](skills/融资谈判/pitch-deck.md) |
 | 投资人对接 | 建立管线、获取温暖介绍、管理融资流程 | [`skills/融资谈判/investor-outreach.md`](skills/融资谈判/investor-outreach.md) |
+| 融资申请递交 | 核实申请渠道、复核授权并确认送达 | [`skills/融资谈判/pitch-submission.md`](skills/融资谈判/pitch-submission.md) |
 | 投资条款 | 经济条款、控制权条款、谈判策略 | [`skills/融资谈判/term-sheet.md`](skills/融资谈判/term-sheet.md) |
 
 ### 技术选型
@@ -92,9 +93,10 @@ cat skills/产品验证/mvp-building.md
 7. community-building.md   → 如何建立忠实用户群？
 8. pitch-deck.md           → 如何获取融资？
 9. investor-outreach.md    → 如何找到投资人？
-10. term-sheet.md          → 如何评估投资条款？
-11. saas-architecture.md   → 如何为扩展做架构设计？
-12. scaling-strategy.md    → 如何应对增长？
+10. pitch-submission.md    → 如何避免重复提交并确认对方已收到申请？
+11. term-sheet.md          → 如何评估投资条款？
+12. saas-architecture.md   → 如何为扩展做架构设计？
+13. scaling-strategy.md    → 如何应对增长？
 ```
 
 ## 相关项目
