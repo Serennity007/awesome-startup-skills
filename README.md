@@ -8,7 +8,7 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![CI](https://github.com/liangzhengtao/awesome-startup-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/liangzhengtao/awesome-startup-skills/actions/workflows/ci.yml)
 
-> **From idea to IPO. 12 AI skills every founder needs.**
+> **From idea to IPO. 13 AI skills every founder needs.**
 
 ---
 
@@ -45,6 +45,7 @@ A curated collection of AI-powered skills for founders, indie hackers, and side-
 |-------|-------------|------|
 | Pitch Deck | 12-slide investor story with templates and case studies | [`skills/融资谈判/pitch-deck.md`](skills/融资谈判/pitch-deck.md) |
 | Investor Outreach | Build pipeline, get warm intros, manage the fundraise | [`skills/融资谈判/investor-outreach.md`](skills/融资谈判/investor-outreach.md) |
+| Pitch Submission | Verify the route, review permissions and confirm delivery | [`skills/融资谈判/pitch-submission.md`](skills/融资谈判/pitch-submission.md) |
 | Term Sheet | Economic terms, control terms, negotiation strategies | [`skills/融资谈判/term-sheet.md`](skills/融资谈判/term-sheet.md) |
 
 ### Tech Stack
@@ -92,9 +93,10 @@ First-time founder journey:
 7. community-building.md   → How do I build a loyal user base?
 8. pitch-deck.md           → How do I raise funding?
 9. investor-outreach.md    → How do I find investors?
-10. term-sheet.md          → How do I evaluate their offer?
-11. saas-architecture.md   → How do I architect for scale?
-12. scaling-strategy.md    → How do I handle growth?
+10. pitch-submission.md    → How do I submit my pitch once and verify delivery?
+11. term-sheet.md          → How do I evaluate their offer?
+12. saas-architecture.md   → How do I architect for scale?
+13. scaling-strategy.md    → How do I handle growth?
 ```
 
 ## See Also
